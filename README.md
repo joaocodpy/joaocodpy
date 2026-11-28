@@ -24,7 +24,13 @@
 ### 🐍 PYTHON ESTUDOS
 
 <a href="https://github.com/joaocodpy/python-estudos">
+
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
+
+<br>
+
+<img src="https://img.shields.io/badge/PYTHON%20PROJETOS-CLIQUE%20AQUI%20%E2%86%92?style=flat&labelColor=241044&color=7C3AED&logo=github&logoColor=white" alt="Python Projetos - Clique aqui" />
+
 </a>
 
 <br>
