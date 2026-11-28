@@ -25,7 +25,7 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/PYTHON_PROJETOS-CLIQUE_AQUI_%E2%86%92?style=flat&labelColor=241044&color=7C3AED&logo=github&logoColor=white" alt="Python Projetos - Clique aqui" />
+<img src="https://img.shields.io/badge/PYTHON%20PROJETOS-CLIQUE%20AQUI%20%E2%86%92?style=flat&labelColor=241044&color=7C3AED&logo=github&logoColor=white" alt="Python Projetos - Clique aqui" />
 
 </a>
 
