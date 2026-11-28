@@ -21,10 +21,10 @@
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
 </a>
 
-<br>
+<br><br>
 
 <a href="https://github.com/joaocodpy/python-estudos">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7C3AED?style=flat&logo=github&logoColor=white" alt="Explore Project" />
+<img src="https://img.shields.io/badge/CLIQUE_AQUI_PARA_VER_OS_PROJETOS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Clique aqui para ver os projetos" />
 </a>
 
 <br><br>
@@ -171,3 +171,4 @@ I'm a programming student currently dedicated to learning Python and developing 
 <sub>JOÃO | PYTHON • 2026</sub>
 
 </div>
+
