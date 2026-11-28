@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá! | Hello! 👋
 
-<!--
-**joaocodpy/joaocodpy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🇧🇷 Atualmente estou aprendendo Python e desenvolvendo minha base em programação. Este perfil será meu espaço para compartilhar projetos, aprendizados e minha evolução na tecnologia.
 
-Here are some ideas to get you started:
+🇺🇸 I'm currently learning Python and building my programming foundation. This profile will be my space to share projects, learnings and my progress in technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📚 O que estou aprendendo | What I'm Learning
+
+🇧🇷 Estudando Python, lógica, variáveis, loops, funções e estruturas condicionais, praticando através de pequenos projetos.
+
+🇺🇸 Learning Python, logic, variables, loops, functions and conditionals, practicing through small projects.
