@@ -5,37 +5,9 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Python-Learning-7C3AED?style=for-the-badge&logo=python&logoColor=white" alt="Python Learning" />
-<img src="https://img.shields.io/badge/Focus-Programming-181717?style=for-the-badge&logo=github&logoColor=white" alt="Programming" />
-<img src="https://img.shields.io/badge/Status-Developing-6D28D9?style=for-the-badge" alt="Developing" />
-
-</div>
-
----
-
-<div align="center">
-
-## ⭐ `Featured Project | Projeto em Destaque`
-
-<a href="https://github.com/joaocodpy/python-estudos">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
-</a>
-
-<br>
-
-<a href="https://github.com/joaocodpy/python-estudos">
-<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore Project" />
-</a>
-
-<br><br>
-
-**🇧🇷 Python Estudos**
-
-Meu espaço dedicado aos estudos, exercícios, experimentos e evolução na programação.
-
-**🇺🇸 Python Studies**
-
-My space dedicated to programming studies, exercises, experiments and continuous improvement.
+<img src="https://img.shields.io/badge/Python-Learning-7C3AED?style=flat&logo=python&logoColor=white" alt="Python Learning" />
+<img src="https://img.shields.io/badge/Focus-Programming-4C1D95?style=flat&logo=github&logoColor=white" alt="Programming" />
+<img src="https://img.shields.io/badge/Status-Developing-6D28D9?style=flat" alt="Developing" />
 
 </div>
 
@@ -57,45 +29,33 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 ---
 
+<div align="center">
+
 ## `02. Focus Areas | Áreas de Estudo`
 
-<table align="center">
-<tr>
-<td width="33%" align="center" valign="top">
+<img src="https://img.shields.io/badge/Python_Development-7C3AED?style=flat&logo=python&logoColor=white" alt="Python Development" />
+<img src="https://img.shields.io/badge/Programming_Logic-54258D?style=flat&logo=codewars&logoColor=white" alt="Programming Logic" />
+<img src="https://img.shields.io/badge/Project_Building-6D28D9?style=flat&logo=github&logoColor=white" alt="Project Building" />
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" width="45" alt="Python" />
+</div>
 
-### Python Development
+**Python Development | Desenvolvimento Python**
 
 🇧🇷 Fundamentos, sintaxe, estruturas de dados e desenvolvimento de projetos.
 
 🇺🇸 Fundamentals, syntax, data structures and project development.
 
-</td>
-<td width="33%" align="center" valign="top">
-
-<img src="https://img.icons8.com/fluency/96/flow-chart.png" width="45" alt="Programming Logic" />
-
-### Programming Logic
+**Programming Logic | Lógica de Programação**
 
 🇧🇷 Desenvolvimento do raciocínio lógico e resolução de problemas.
 
 🇺🇸 Logical thinking development and problem-solving.
 
-</td>
-<td width="33%" align="center" valign="top">
-
-<img src="https://skillicons.dev/icons?i=github&theme=dark" width="45" alt="GitHub" />
-
-### Project Building
+**Project Building | Desenvolvimento de Projetos**
 
 🇧🇷 Prática, organização de código e construção de projetos pessoais.
 
 🇺🇸 Practice, code organization and personal project development.
-
-</td>
-</tr>
-</table>
 
 ---
 
@@ -107,30 +67,51 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Python-Currently%20Learning-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python currently learning" />
+<img src="https://img.shields.io/badge/Python-Currently%20Learning-7C3AED?style=flat-square&logo=python&logoColor=white" alt="Python Currently Learning" />
 
 </div>
 
 ---
 
-## `04. Development Goals | Objetivos`
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## ⭐ `04. Featured Project | Projeto em Destaque`
 
-### 🇧🇷 Português
+<a href="https://github.com/joaocodpy/python-estudos">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&bg_color=0D1117&title_color=C4B5FD&text_color=C9D1D9&icon_color=A78BFA&hide_border=true&border_radius=18" alt="Python Estudos Repository" />
+</a>
+
+<br>
+
+<a href="https://github.com/joaocodpy/python-estudos">
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-7C3AED?style=flat&logo=github&logoColor=white" alt="Explore Project" />
+</a>
+
+<br><br>
+
+**🇧🇷 Python Estudos**
+
+Meu espaço dedicado aos estudos, exercícios, experimentos e evolução na programação.
+
+**🇺🇸 Python Studies**
+
+My space dedicated to programming studies, exercises, experiments and continuous improvement.
+
+</div>
+
+---
+
+## `05. Development Goals | Objetivos`
+
+**🇧🇷 Português**
 
 - Dominar os fundamentos de Python.
 - Desenvolver projetos funcionais.
-- Aprimorar lógica de programação.
+- Aprimorar a lógica de programação.
 - Aprender novas tecnologias.
 - Escrever código organizado e legível.
 
-</td>
-<td width="50%" valign="top">
-
-### 🇺🇸 English
+**🇺🇸 English**
 
 - Master Python fundamentals.
 - Build functional projects.
@@ -138,19 +119,15 @@ I'm a programming student currently dedicated to learning Python and developing 
 - Learn new technologies.
 - Write clean and readable code.
 
-</td>
-</tr>
-</table>
-
 ---
 
 <div align="center">
 
-## `05. GitHub Analytics | Estatísticas`
+## `06. GitHub Analytics | Estatísticas`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&bg_color=0D1117&title_color=C4B5FD&text_color=C9D1D9&icon_color=A78BFA&hide_border=true&border_radius=18&rank_icon=github" alt="GitHub Statistics" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&bg_color=0D1117&title_color=C4B5FD&text_color=C9D1D9&hide_border=true&border_radius=18" alt="Most Used Languages" />
 
 </div>
 
@@ -158,16 +135,10 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:241044,100:6D28D9&height=2&section=footer" width="100%" alt="" />
-
-<br>
+<img src="https://capsule-render.vercel.app/api?type=rounded&color=0:241044,100:6D28D9&height=80&section=footer&text=JO%C3%83O%20%7C%20PYTHON&fontSize=20&fontColor=ffffff&animation=fadeIn" width="100%" alt="João | Python Footer" />
 
 **🇧🇷 Construindo conhecimento. Desenvolvendo ideias. Evoluindo constantemente.**
 
 **🇺🇸 Building knowledge. Developing ideas. Growing continuously.**
-
-<br>
-
-<sub>JOÃO | PYTHON • 2026</sub>
 
 </div>
