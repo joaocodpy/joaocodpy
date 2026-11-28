@@ -15,6 +15,34 @@
 
 <div align="center">
 
+## ⭐ `Featured Project | Projeto em Destaque`
+
+<a href="https://github.com/joaocodpy/python-estudos">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
+</a>
+
+<br>
+
+<a href="https://github.com/joaocodpy/python-estudos">
+<img src="https://img.shields.io/badge/EXPLORE%20PROJECT-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Explore Project" />
+</a>
+
+<br><br>
+
+**🇧🇷 Python Estudos**
+
+Meu espaço dedicado aos estudos, exercícios, experimentos e evolução na programação.
+
+**🇺🇸 Python Studies**
+
+My space dedicated to programming studies, exercises, experiments and continuous improvement.
+
+</div>
+
+---
+
+<div align="center">
+
 ## `01. About Me | Sobre Mim`
 
 **🇧🇷 Português**
@@ -85,27 +113,7 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 ---
 
-## `04. Featured Project | Projeto em Destaque`
-
-<div align="center">
-
-<a href="https://github.com/joaocodpy/python-estudos">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
-</a>
-
-</div>
-
-**🇧🇷 Python Estudos**
-
-Repositório dedicado ao aprendizado de Python, com exercícios, experimentos e práticas para desenvolver minhas habilidades de programação.
-
-**🇺🇸 Python Studies**
-
-A repository dedicated to learning Python through exercises, experiments and practical coding activities to improve my programming skills.
-
----
-
-## `05. Development Goals | Objetivos`
+## `04. Development Goals | Objetivos`
 
 <table>
 <tr>
@@ -138,7 +146,7 @@ A repository dedicated to learning Python through exercises, experiments and pra
 
 <div align="center">
 
-## `06. GitHub Analytics | Estatísticas`
+## `05. GitHub Analytics | Estatísticas`
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
