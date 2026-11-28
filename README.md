@@ -17,25 +17,21 @@
 
 ## ⭐ `Featured Project | Projeto em Destaque`
 
+### 🐍 PYTHON ESTUDOS
+
 <a href="https://github.com/joaocodpy/python-estudos">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
+
+<br>
+
+<img src="https://img.shields.io/badge/CLIQUE_AQUI_PARA_VER_OS_ESTUDOS_%E2%86%92-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Clique aqui para ver os estudos" />
 </a>
 
-<br><br>
+<br>
 
-<a href="https://github.com/joaocodpy/python-estudos">
-<img src="https://img.shields.io/badge/CLIQUE_AQUI_PARA_VER_OS_PROJETOS-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Clique aqui para ver os projetos" />
-</a>
+🇧🇷 Meu espaço de estudos, exercícios, projetos e evolução na programação.
 
-<br><br>
-
-**🇧🇷 Python Estudos**
-
-Meu espaço dedicado aos estudos, exercícios, experimentos e evolução na programação.
-
-**🇺🇸 Python Studies**
-
-My space dedicated to programming studies, exercises, experiments and continuous improvement.
+🇺🇸 My space for programming studies, exercises, projects and continuous improvement.
 
 </div>
 
@@ -171,4 +167,3 @@ I'm a programming student currently dedicated to learning Python and developing 
 <sub>JOÃO | PYTHON • 2026</sub>
 
 </div>
-
