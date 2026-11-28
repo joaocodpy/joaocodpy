@@ -1,4 +1,4 @@
-# Olá! | Hello! 👋
+# Olá! | Hello! 
 
 🇧🇷 Atualmente estou aprendendo Python e desenvolvendo minha base em programação. Este perfil será meu espaço para compartilhar projetos, aprendizados e minha evolução na tecnologia.
 
@@ -6,7 +6,7 @@
 
 ---
 
-## 📚 O que estou aprendendo | What I'm Learning
+## O que estou aprendendo | What I'm Learning
 
 🇧🇷 Estudando Python, lógica, variáveis, loops, funções e estruturas condicionais, praticando através de pequenos projetos.
 
