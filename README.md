@@ -5,9 +5,9 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/Python-Learning-7C3AED?style=flat&logo=python&logoColor=white" alt="Python Learning" />
-<img src="https://img.shields.io/badge/Focus-Programming-181717?style=flat&logo=github&logoColor=white" alt="Programming" />
-<img src="https://img.shields.io/badge/Status-Developing-6D28D9?style=flat" alt="Developing" />
+<img src="https://img.shields.io/badge/Python-Learning?style=flat&labelColor=241044&color=7C3AED&logo=python&logoColor=white" alt="Python Learning" />
+<img src="https://img.shields.io/badge/Focus-Programming?style=flat&labelColor=181717&color=54258D&logo=github&logoColor=white" alt="Programming Focus" />
+<img src="https://img.shields.io/badge/Status-Developing?style=flat&labelColor=241044&color=6D28D9" alt="Developing" />
 
 </div>
 
@@ -20,11 +20,13 @@
 ### 🐍 PYTHON ESTUDOS
 
 <a href="https://github.com/joaocodpy/python-estudos">
+
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=joaocodpy&repo=python-estudos&theme=tokyonight&hide_border=true" alt="Python Estudos Repository" />
 
 <br>
 
-<img src="https://img.shields.io/badge/CLIQUE_AQUI_PARA_VER_OS_ESTUDOS_%E2%86%92-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Clique aqui para ver os estudos" />
+<img src="https://img.shields.io/badge/PYTHON_ESTUDOS-CLIQUE_AQUI_PARA_VER_OS_ESTUDOS_%E2%86%92?style=flat&labelColor=241044&color=7C3AED&logo=github&logoColor=white" alt="Python Estudos - Clique aqui para ver os estudos" />
+
 </a>
 
 <br>
@@ -103,7 +105,7 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 <br><br>
 
-<img src="https://img.shields.io/badge/Python-Currently%20Learning-3776AB?style=flat&logo=python&logoColor=white" alt="Python currently learning" />
+<img src="https://img.shields.io/badge/Python-Currently%20Learning?style=flat&labelColor=241044&color=3776AB&logo=python&logoColor=white" alt="Python currently learning" />
 
 </div>
 
