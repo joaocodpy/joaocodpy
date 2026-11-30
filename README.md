@@ -150,7 +150,7 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 ## `05. GitHub Analytics | Estatísticas`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&cache_seconds=21600" alt="GitHub Statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&show=reviews,prs_reviewed&cache_seconds=21600" alt="GitHub Statistics" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=21600" alt="Most Used Languages" />
 
