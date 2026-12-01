@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0D1117,50:241044,100:6D28D9&height=210&section=header&text=Jo%C3%A3o%20%7C%20Python&fontSize=42&fontColor=ffffff&fontAlignY=40&desc=PROGRAMMING%20%7C%20LEARNING%20%7C%20BUILDING&descAlignY=65&descSize=14&animation=fadeIn" alt="João | Python" />
@@ -149,7 +150,7 @@ I'm a programming student currently dedicated to learning Python and developing 
 
 ## `05. GitHub Analytics | Estatísticas`
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=joaocodpy&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocodpy&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 
